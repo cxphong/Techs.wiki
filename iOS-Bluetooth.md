@@ -18,6 +18,8 @@
 5. **Cách tăng tốc độ write trên iOS?**
 
    Write với type **No Response** iOS sẽ gửi 4 packets với mỗi connection interval.
+
    Ví dụ: 
         1 connection interval là 20 ms, 1 packet là 20 bytes
+
         Khi đó tốc độ là: (1000/20) * 200 * 4 = 4000 bytes/s = 3.9 MB/s
