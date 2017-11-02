@@ -6,3 +6,11 @@
 
     Chỉ suppport từ iphone 6 về sau (Chưa kiểm chứng)
     http://appleinsider.com/articles/15/10/09/apple-officially-adds-bluetooth-42-support-to-iphone-6-6-plus-ipad-air-2
+
+3. **Số lượng connection tối đa mà iOS có thể thực hiện?**
+
+    Không giới hạn.
+
+4. **BLE có chạy trên máy ảo iOS được không?**
+
+   Không.
