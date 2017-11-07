@@ -28,6 +28,8 @@
 
     https://developer.apple.com/library/content/qa/qa1931/_index.html
 
+    https://developer.apple.com/hardwaredrivers/BluetoothDesignGuidelines.pdf
+
 6. **Hành vi của iOS khi app chạy ngầm & app bị kill?**
     
     
