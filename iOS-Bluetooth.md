@@ -23,6 +23,11 @@
 
         1 connection interval là 20 ms, 1 packet là 20 bytes
         Khi đó tốc độ là: (1000/20) * 200 * 4 = 4000 bytes/s = 3.9 KB/s
+
+6. **Thông tin về connection inverval?**
+
+    https://developer.apple.com/library/content/qa/qa1931/_index.html
+
 6. **Hành vi của iOS khi app chạy ngầm & app bị kill?**
     
     
